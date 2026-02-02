@@ -1,0 +1,71 @@
+body {
+    background-color: rgb(46, 8, 84);
+    font-family: 'Times New Roman', Times, serif;
+    min-height: 100vh; 
+    display: flex;
+    justify-content: center; 
+    align-items: center; 
+}
+
+
+.container-total{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+h1 {
+    font-size: 32px;
+    font-weight: bold;
+    color: white;
+    
+}
+
+.container-calculadora{
+    border-style: none;
+    background-color: white;
+    border-radius: 10px;
+    padding: 30px 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+
+    
+   
+}
+
+.container-formulario{
+    display: flex;
+    flex-direction: row;
+    gap: 5px;
+    align-items: center;
+}
+
+.container-formulario label{
+    font-size: 18px;
+}
+
+.container-formulario input{
+    flex: 1;
+    padding: 5px;
+}
+
+textarea{
+    width: 100%;
+    box-sizing: border-box;
+    border: 1px solid #ccc;
+    font-family: inherit;
+    overflow-y: scroll
+}
+
+button{
+    cursor: pointer;
+    padding: 5px 10px;
+    border: 1px solid #ccc;
+    background-color: whitesmoke;
+    font-family: inherit;
+    font-size: 14px;
+    width: fit-content; 
+}
+

@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="reset.css" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Desafio DOM</title>
+  </head>
+  <body>
+    <div class="container-total">
+      <h1>Média das Notas dos Alunos</h1>
+      <div class="container-calculadora">
+        <div class="container-formulario">
+          <label for="elemento">Nota:</label>
+          <input type="text" id="elemento" name="elemento" required />
+          <button id="btn-adicionar" type="submit">Adicionar</button>
+        </div>
+        <textarea id="lista-notas" cols="30" rows="8" style="resize: none"></textarea>
+        <button id="btn-calcular" type="submit">Calcular Média</button>
+        <p id="resultado">A média é:</p>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
